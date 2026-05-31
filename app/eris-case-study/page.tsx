@@ -50,7 +50,7 @@ function ErrorState({ onRetry }: { onRetry: () => void }) {
         <h2 className="text-xl font-bold text-[#1E3A8A]">Unable to Load Audit Data</h2>
         <p className="text-sm text-slate-500">
           Could not fetch the sample audit data. Please ensure the backend is running at{' '}
-          <code className="text-xs bg-slate-100 px-1 rounded">localhost:8000</code>.
+          <code className="text-xs bg-slate-100 px-1 rounded">foundin-backend-1772.onrender.com</code>.
         </p>
         <button
           onClick={onRetry}
